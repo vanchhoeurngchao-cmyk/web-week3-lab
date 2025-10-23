@@ -1,0 +1,12 @@
+/* TODO */
+button{
+    background-color: #E98EB4;
+    border: 3px #CC6C91 solid;
+    color: white;
+    border-radius: 15px;
+    padding: 10px 20px;
+}
+button:hover{
+    background-color: #954A81;
+    border: 3px #693259 solid;
+}
